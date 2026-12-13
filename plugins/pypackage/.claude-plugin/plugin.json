@@ -1,0 +1,8 @@
+{
+  "name": "pypackage",
+  "version": "0.1.0",
+  "description": "TODO: describe pypackage",
+  "author": { "name": "Adam Strejcovsky" },
+  "license": "MIT",
+  "keywords": []
+}
